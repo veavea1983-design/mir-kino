@@ -4,5 +4,5 @@
 @import url('03-generic.css');
 @import url('04-elements.css');
 @import url('05-objects.css');
-@import url('06-components.css');
+@import url('06-components.css?v=3');
 @import url('07-utilities.css');
