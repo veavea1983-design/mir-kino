@@ -1,6 +1,6 @@
 import { genres, loadFilms, filterFilms } from './data.js';
 import { getFavorites, saveFavorites, toggleFavorite } from './storage.js';
-import { renderFilms, renderGenres, syncFavoriteButtons, notify, escapeHtml, genreUrl } from './ui.js';
+import { renderFilms, renderGenres, syncFavoriteButtons, notify, escapeHtml, genreUrl, posterMarkup, initPosterFallback } from './ui.js?v=2';
 
 const $ = selector => document.querySelector(selector);
 const page = document.body.dataset.page;
@@ -68,7 +68,7 @@ function initMovie() {
   const title = escapeHtml(film.title);
   document.title = `${film.title} — Мир кино`;
   $('#movie-crumb').textContent = film.title;
-  $('#movie-detail').innerHTML = `<article class="movie-detail"><img class="movie-detail__poster" src="${escapeHtml(film.image)}" alt="Графическая обложка фильма ${title}" width="420" height="600"><div><span class="eyebrow">КАРТОЧКА ФИЛЬМА</span><h1>${title}</h1><p class="movie-detail__original">${escapeHtml(film.originalTitle)}</p><div class="movie-detail__tags"><span class="tag">${film.year}</span><a class="tag" href="${genreUrl(film.genre)}">${escapeHtml(film.genre)}</a></div><h2>О фильме</h2><p class="movie-detail__description">${escapeHtml(film.description)}</p><dl class="movie-detail__facts"><dt>Режиссёр</dt><dd>${escapeHtml(film.director)}</dd><dt>В ролях</dt><dd>${escapeHtml(film.cast)}</dd><dt>Год выпуска</dt><dd>${film.year}</dd></dl><div class="movie-detail__actions"><button class="button button--primary" type="button" data-favorite="${escapeHtml(film.id)}" data-title="${title}">♡ В избранное</button><a class="button button--secondary" href="catalog.html">← К каталогу</a></div></div></article>`;
+  $('#movie-detail').innerHTML = `<article class="movie-detail">${posterMarkup(film, 'movie-detail__poster', false)}<div><span class="eyebrow">КАРТОЧКА ФИЛЬМА</span><h1>${title}</h1><p class="movie-detail__original">${escapeHtml(film.originalTitle)}</p><div class="movie-detail__tags"><span class="tag">${film.year}</span><a class="tag" href="${genreUrl(film.genre)}">${escapeHtml(film.genre)}</a></div><h2>О фильме</h2><p class="movie-detail__description">${escapeHtml(film.description)}</p><dl class="movie-detail__facts"><dt>Режиссёр</dt><dd>${escapeHtml(film.director)}</dd><dt>В ролях</dt><dd>${escapeHtml(film.cast)}</dd><dt>Год выпуска</dt><dd>${film.year}</dd></dl><div class="movie-detail__actions"><button class="button button--primary" type="button" data-favorite="${escapeHtml(film.id)}" data-title="${title}">♡ В избранное</button><a class="button button--secondary" href="catalog.html">← К каталогу</a></div></div></article>`;
   const related = films.filter(item => item.genre === film.genre && item.id !== film.id);
   $('#related-section').hidden = !related.length;
   $('#related-link').href = genreUrl(film.genre);
@@ -126,6 +126,7 @@ function initFavoriteEvents() {
 }
 
 async function init() {
+  initPosterFallback();
   initHeader();
   if (page === 'about') { initFeedback(); return; }
   try {

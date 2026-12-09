@@ -8,10 +8,9 @@
     "director": "Кристофер Нолан",
     "cast": "Мэттью Макконахи, Энн Хэтэуэй, Джессика Честейн",
     "description": "Когда Земля становится непригодной для жизни, команда исследователей отправляется за пределы Солнечной системы в поисках нового дома для человечества.",
-    "motif": "planet",
-    "color": "#101c38",
-    "accent": "#e4b582",
-    "image": "images/interstellar.svg"
+    "image": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/157336",
+    "posterBackup": "https://image.tmdb.org/t/p/w500/pbrkL804c8yAv3zBZR4QPEafpAR.jpg"
   },
   {
     "id": "inception",
@@ -22,10 +21,9 @@
     "director": "Кристофер Нолан",
     "cast": "Леонардо Ди Каприо, Джозеф Гордон-Левитт, Эллиот Пейдж",
     "description": "Специалист по проникновению в сны получает необычное задание: не украсть идею, а внедрить её в сознание человека.",
-    "motif": "city",
-    "color": "#183b45",
-    "accent": "#b4d7cc",
-    "image": "images/inception.svg"
+    "image": "https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/27205",
+    "posterBackup": ""
   },
   {
     "id": "arrival",
@@ -36,10 +34,9 @@
     "director": "Дени Вильнёв",
     "cast": "Эми Адамс, Джереми Реннер, Форест Уитакер",
     "description": "Лингвист пытается установить контакт с внеземными гостями и понять смысл их появления на Земле.",
-    "motif": "oval",
-    "color": "#293d43",
-    "accent": "#c9c7af",
-    "image": "images/arrival.svg"
+    "image": "https://image.tmdb.org/t/p/w500/x2FJsf1ElAgr63Y3PNPtJrcmpoe.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/329865",
+    "posterBackup": "https://www.impawards.com/2016/posters/arrival_ver12_xxlg.jpg"
   },
   {
     "id": "grand-budapest",
@@ -50,10 +47,9 @@
     "director": "Уэс Андерсон",
     "cast": "Рэйф Файнс, Тони Револори, Сирша Ронан",
     "description": "Консьерж знаменитого отеля и его молодой помощник оказываются втянуты в историю с наследством и похищенной картиной.",
-    "motif": "hotel",
-    "color": "#642d48",
-    "accent": "#f3b4b1",
-    "image": "images/grand-budapest.svg"
+    "image": "https://image.tmdb.org/t/p/w500/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/120467",
+    "posterBackup": ""
   },
   {
     "id": "groundhog-day",
@@ -64,10 +60,9 @@
     "director": "Харольд Рэмис",
     "cast": "Билл Мюррей, Энди Макдауэлл, Крис Эллиотт",
     "description": "Телеведущий обнаруживает, что снова и снова проживает один и тот же день в маленьком городе.",
-    "motif": "clock",
-    "color": "#314964",
-    "accent": "#f7cb78",
-    "image": "images/groundhog-day.svg"
+    "image": "https://image.tmdb.org/t/p/w500/gCgt1WARPZaXnq523ySQEUKinCs.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/137",
+    "posterBackup": "https://b1.filmpro.ru/c/62353.jpg"
   },
   {
     "id": "intouchables",
@@ -78,10 +73,9 @@
     "director": "Оливье Накаш, Эрик Толедано",
     "cast": "Франсуа Клюзе, Омар Си",
     "description": "Неожиданная дружба состоятельного аристократа и его нового помощника меняет жизнь обоих.",
-    "motif": "duo",
-    "color": "#324a58",
-    "accent": "#efce9d",
-    "image": "images/intouchables.svg"
+    "image": "https://image.tmdb.org/t/p/w500/1QU7HKgsQbGpzsJbJK4pAVQV9F5.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/77338",
+    "posterBackup": "https://assets.lls.fr/pages/52314584/emc5.9.affiche-intouchables1.webp"
   },
   {
     "id": "shawshank",
@@ -92,10 +86,9 @@
     "director": "Фрэнк Дарабонт",
     "cast": "Тим Роббинс, Морган Фримен",
     "description": "Осуждённый банкир пытается сохранить надежду и достоинство, проводя годы в тюрьме.",
-    "motif": "bars",
-    "color": "#3a2f34",
-    "accent": "#e4ae75",
-    "image": "images/shawshank.svg"
+    "image": "https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/278",
+    "posterBackup": ""
   },
   {
     "id": "forrest-gump",
@@ -106,10 +99,9 @@
     "director": "Роберт Земекис",
     "cast": "Том Хэнкс, Робин Райт, Гэри Синиз",
     "description": "История жизни простодушного человека, который становится свидетелем важных событий американской истории.",
-    "motif": "feather",
-    "color": "#566a71",
-    "accent": "#eae3c8",
-    "image": "images/forrest-gump.svg"
+    "image": "https://image.tmdb.org/t/p/w500/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/13",
+    "posterBackup": ""
   },
   {
     "id": "whiplash",
@@ -120,10 +112,9 @@
     "director": "Дэмьен Шазелл",
     "cast": "Майлз Теллер, Дж. К. Симмонс",
     "description": "Молодой барабанщик стремится стать выдающимся музыкантом под руководством требовательного преподавателя.",
-    "motif": "drum",
-    "color": "#392326",
-    "accent": "#f5b960",
-    "image": "images/whiplash.svg"
+    "image": "https://image.tmdb.org/t/p/w500/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/244786",
+    "posterBackup": ""
   },
   {
     "id": "shutter-island",
@@ -134,10 +125,9 @@
     "director": "Мартин Скорсезе",
     "cast": "Леонардо Ди Каприо, Марк Руффало, Бен Кингсли",
     "description": "Два федеральных маршала приезжают в закрытую клинику на острове, чтобы расследовать исчезновение пациентки.",
-    "motif": "lighthouse",
-    "color": "#263944",
-    "accent": "#c8d6dd",
-    "image": "images/shutter-island.svg"
+    "image": "https://image.tmdb.org/t/p/w500/4GDy0PHYX3VRXUtwK5ysFbg3kEx.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/11324",
+    "posterBackup": ""
   },
   {
     "id": "prestige",
@@ -148,10 +138,9 @@
     "director": "Кристофер Нолан",
     "cast": "Хью Джекман, Кристиан Бейл, Майкл Кейн",
     "description": "Соперничество двух иллюзионистов превращается в опасную борьбу за секрет идеального фокуса.",
-    "motif": "hat",
-    "color": "#301c38",
-    "accent": "#b7a3d8",
-    "image": "images/prestige.svg"
+    "image": "https://image.tmdb.org/t/p/w500/bdN3gXuIZYaJP7ftKK2sU0nPtEA.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/1124",
+    "posterBackup": ""
   },
   {
     "id": "gone-girl",
@@ -162,10 +151,9 @@
     "director": "Дэвид Финчер",
     "cast": "Бен Аффлек, Розамунд Пайк, Нил Патрик Харрис",
     "description": "Исчезновение женщины в годовщину свадьбы привлекает внимание полиции и заставляет общественность усомниться в её муже.",
-    "motif": "eye",
-    "color": "#35434a",
-    "accent": "#b8d5d4",
-    "image": "images/gone-girl.svg"
+    "image": "https://image.tmdb.org/t/p/w500/qymaJhucquUwjpb8oiqynMeXnID.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/210577",
+    "posterBackup": "https://amc-theatres-res.cloudinary.com/v1572969931/amc-cdn/production/2/movies/44000/44025/Poster/173646R1.jpg"
   },
   {
     "id": "mad-max",
@@ -176,10 +164,9 @@
     "director": "Джордж Миллер",
     "cast": "Том Харди, Шарлиз Терон, Николас Холт",
     "description": "В мире после катастрофы беглецы пересекают пустыню, пытаясь вырваться из-под власти жестокого правителя.",
-    "motif": "desert",
-    "color": "#743a26",
-    "accent": "#f7c37a",
-    "image": "images/mad-max.svg"
+    "image": "https://image.tmdb.org/t/p/w500/hA2ple9q4qnwxp3hKVNhroipsir.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/76341",
+    "posterBackup": ""
   },
   {
     "id": "john-wick",
@@ -190,10 +177,9 @@
     "director": "Чад Стахелски",
     "cast": "Киану Ривз, Майкл Нюквист, Альфи Аллен",
     "description": "Бывший наёмный убийца возвращается к прошлому после того, как преступники разрушают его спокойную жизнь.",
-    "motif": "neon",
-    "color": "#242440",
-    "accent": "#ba9df1",
-    "image": "images/john-wick.svg"
+    "image": "https://image.tmdb.org/t/p/w500/fZPSd91yGE9fCcCe6OoQr6E3Bev.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/245891",
+    "posterBackup": ""
   },
   {
     "id": "dark-knight",
@@ -204,10 +190,9 @@
     "director": "Кристофер Нолан",
     "cast": "Кристиан Бейл, Хит Леджер, Аарон Экхарт",
     "description": "Бэтмен сталкивается с Джокером, который стремится погрузить Готэм в хаос.",
-    "motif": "skyline",
-    "color": "#202c3b",
-    "accent": "#adc6eb",
-    "image": "images/dark-knight.svg"
+    "image": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/155",
+    "posterBackup": ""
   },
   {
     "id": "alien",
@@ -218,10 +203,9 @@
     "director": "Ридли Скотт",
     "cast": "Сигурни Уивер, Том Скеррит, Джон Хёрт",
     "description": "Экипаж космического корабля получает загадочный сигнал и встречается с неизвестной опасной формой жизни.",
-    "motif": "egg",
-    "color": "#182c2b",
-    "accent": "#a5d18a",
-    "image": "images/alien.svg"
+    "image": "https://image.tmdb.org/t/p/w500/vfrQk5IPloGg1v9Rzbh2Eg3VGyM.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/348",
+    "posterBackup": ""
   },
   {
     "id": "quiet-place",
@@ -232,10 +216,9 @@
     "director": "Джон Красински",
     "cast": "Эмили Блант, Джон Красински, Милли Симмондс",
     "description": "Семья пытается выжить в мире, где опасные существа реагируют на любой звук.",
-    "motif": "sound",
-    "color": "#352c37",
-    "accent": "#e8a7a7",
-    "image": "images/quiet-place.svg"
+    "image": "https://image.tmdb.org/t/p/w500/nAU74GmpUk7t5iklEp3bufwDq4n.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/447332",
+    "posterBackup": ""
   },
   {
     "id": "get-out",
@@ -246,9 +229,8 @@
     "director": "Джордан Пил",
     "cast": "Дэниел Калуя, Эллисон Уильямс, Брэдли Уитфорд",
     "description": "Молодой человек приезжает знакомиться с семьёй своей девушки и замечает тревожные странности в поведении окружающих.",
-    "motif": "spiral",
-    "color": "#2c333b",
-    "accent": "#d9ba96",
-    "image": "images/get-out.svg"
+    "image": "https://image.tmdb.org/t/p/w500/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg",
+    "posterSource": "https://www.themoviedb.org/movie/419430",
+    "posterBackup": ""
   }
 ]
