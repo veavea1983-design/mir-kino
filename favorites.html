@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Мир кино — информационный каталог фильмов по жанрам">
+  <title>Избранное — Мир кино</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <script src="js/theme-init.js"></script>
+  <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body data-page="favorites">
+  <a href="#main" class="skip-link">К содержанию</a>
+  <header class="header"><div class="container header__inner">
+    <a class="brand" href="index.html" aria-label="Мир кино — главная"><img src="images/favicon.svg" alt="" width="36" height="36"><span>МИР<span class="brand__accent">КИНО</span><small>КИНОКАТАЛОГ</small></span></a>
+    <nav class="nav" id="navigation" aria-label="Основная навигация"><a class="nav__link" href="index.html">Главная</a><a class="nav__link" href="catalog.html">Каталог</a><a class="nav__link" href="genres.html">Жанры</a><a class="nav__link nav__link--active" href="favorites.html" aria-current="page">Избранное</a><a class="nav__link" href="about.html">О сайте</a></nav>
+    <div class="header__actions"><button class="icon-button" id="theme-toggle" type="button" aria-label="Переключить тему" title="Переключить тему"><span id="theme-icon" aria-hidden="true">☀</span></button><button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Открыть меню" aria-controls="navigation" aria-expanded="false"><span aria-hidden="true">☰</span></button></div>
+  </div></header>
+  <main class="container main" id="main"><section class="page-heading"><span class="eyebrow">ЛИЧНАЯ КОЛЛЕКЦИЯ</span><h1>Избранное</h1><p>Фильмы, которые вы хотите посмотреть или сохранить на потом.</p></section><div class="results-bar"><p id="favorite-count" role="status"></p><button id="clear-favorites" class="button button--secondary" type="button" hidden>Очистить список</button></div><div id="favorites-grid" class="film-grid"></div><section class="empty" id="favorites-empty" hidden><span class="empty__icon" aria-hidden="true">♡</span><h2>Здесь пока пусто</h2><p>Нажмите на сердечко рядом с фильмом в каталоге, чтобы добавить его сюда.</p><a class="button button--primary" href="catalog.html">Перейти в каталог</a></section><noscript><p>Для работы интерактивного каталога включите JavaScript.</p></noscript></main>
+  <footer class="footer"><div class="container footer__inner"><div><a class="footer__brand" href="index.html">МИР КИНО</a><p>Учебный информационный проект · 2026</p></div><a href="about.html">О проекте</a></div></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
