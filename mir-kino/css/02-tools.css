@@ -1,4 +1,0 @@
-/* Общий переиспользуемый фокус для интерактивных элементов. */
-:where(a, button, input, select, textarea):focus-visible {
-  outline: 3px solid var(--accent); outline-offset: 3px;
-}
