@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Мир кино — информационный каталог фильмов по жанрам">
+  <title>Каталог — Мир кино</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <script src="js/theme-init.js"></script>
+  <link rel="stylesheet" href="css/main.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body data-page="catalog">
+  <a href="#main" class="skip-link">К содержанию</a>
+  <header class="header"><div class="container header__inner">
+    <a class="brand" href="index.html" aria-label="Мир кино — главная"><img src="images/favicon.svg" alt="" width="36" height="36"><span>МИР<span class="brand__accent">КИНО</span><small>КИНОКАТАЛОГ</small></span></a>
+    <nav class="nav" id="navigation" aria-label="Основная навигация"><a class="nav__link" href="index.html">Главная</a><a class="nav__link nav__link--active" href="catalog.html" aria-current="page">Каталог</a><a class="nav__link" href="genres.html">Жанры</a><a class="nav__link" href="favorites.html">Избранное</a><a class="nav__link" href="about.html">О сайте</a></nav>
+    <div class="header__actions"><button class="icon-button" id="theme-toggle" type="button" aria-label="Переключить тему" title="Переключить тему"><span id="theme-icon" aria-hidden="true">☀</span></button><button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Открыть меню" aria-controls="navigation" aria-expanded="false"><span aria-hidden="true">☰</span></button></div>
+  </div></header>
+  <main class="container main" id="main"><section class="page-heading"><span class="eyebrow">КОЛЛЕКЦИЯ</span><h1>Каталог фильмов</h1><p>Найдите фильм по названию или выберите любимый жанр.</p></section><section class="filter-panel" aria-label="Поиск и фильтрация"><form id="filters" class="filter-panel__form"><label class="field field--search">Поиск<input id="search" type="search" placeholder="Название фильма" autocomplete="off"></label><label class="field">Жанр<select id="genre"><option value="">Все жанры</option></select></label><label class="field">Сортировка<select id="sort"><option value="default">По умолчанию</option><option value="new">Сначала новые</option><option value="old">Сначала старые</option><option value="title">По названию</option></select></label><button class="button button--secondary" type="reset">Сбросить</button></form></section><div class="results-bar"><p id="result-count" role="status">Загрузка…</p></div><section class="film-grid" id="catalog-grid" aria-label="Фильмы"></section><div id="catalog-empty" class="empty" hidden><h2>Ничего не найдено</h2><p>Попробуйте изменить запрос или жанр.</p><button class="button button--primary" id="clear-filters">Сбросить фильтры</button></div><noscript><p>Для работы интерактивного каталога включите JavaScript.</p></noscript></main>
+  <footer class="footer"><div class="container footer__inner"><div><a class="footer__brand" href="index.html">МИР КИНО</a><p>Учебный информационный проект · 2026</p></div><a href="about.html">О проекте</a></div></footer>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
